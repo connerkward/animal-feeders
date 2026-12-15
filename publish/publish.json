@@ -1,0 +1,39 @@
+{
+  "mod_id": "tradewind_animal_feeders",
+  "display_name": "Animal Feeders",
+  "slug": "animal-feeders",
+  "summary": "Wooden feeder troughs for every wood. Fill one with feed and nearby animals walk over, eat and breed; babies grow up faster.",
+  "license_id": "MIT",
+  "version_from": "gradle.properties",
+  "jar": "build/libs/animalfeeders-neoforge-1.21.1-{version}.jar",
+  "client_side": "required",
+  "server_side": "required",
+  "modrinth_categories": [
+    "mobs",
+    "game-mechanics"
+  ],
+  "curseforge_categories": [
+    "Mobs"
+  ],
+  "dependencies": [],
+  "links": {
+    "source": "https://github.com/connerkward/animal-feeders",
+    "issues": "https://github.com/connerkward/animal-feeders/issues"
+  },
+  "listing": {
+    "modrinth": "publish/MODRINTH.md",
+    "curseforge": "publish/CURSEFORGE.md",
+    "changelog": "publish/CHANGELOG.md",
+    "icon": "publish/icon-512.png"
+  },
+  "gallery": [],
+  "export": {
+    "exclude": [
+      "build/**",
+      "run/**",
+      ".gradle/**",
+      "tools/model-viewer/vanilla/**"
+    ],
+    "jar_exclude": []
+  }
+}

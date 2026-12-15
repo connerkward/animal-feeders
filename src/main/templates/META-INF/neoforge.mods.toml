@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="Animal Feeders"
+authors="connerkward"
+credits="Inspired by Animal Feeder+ by Apricats; no code or assets from it."
+description='''Wooden feeder troughs for every wood type. Fill one with feed and nearby animals walk over, eat, and breed; babies can grow up faster. Per-feeder settings for range, species and breeding limits.'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="[${minecraft_version},1.22)"
+    ordering="NONE"
+    side="BOTH"

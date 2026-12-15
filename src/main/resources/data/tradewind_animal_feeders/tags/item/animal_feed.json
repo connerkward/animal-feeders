@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wheat",
+    "minecraft:wheat_seeds",
+    "minecraft:pumpkin_seeds",
+    "minecraft:melon_seeds",
+    "minecraft:beetroot_seeds",
+    "minecraft:torchflower_seeds",
+    "minecraft:pitcher_pod",
+    "minecraft:carrot",
+    "minecraft:potato",
+    "minecraft:beetroot",
+    "minecraft:golden_carrot",
+    "minecraft:apple",
+    "minecraft:golden_apple",
+    "minecraft:sugar",
+    "minecraft:hay_block",
+    "minecraft:dandelion",
+    "minecraft:bamboo",
+    "minecraft:sweet_berries",
+    "minecraft:glow_berries",
+    "minecraft:cactus"
+  ]
+}

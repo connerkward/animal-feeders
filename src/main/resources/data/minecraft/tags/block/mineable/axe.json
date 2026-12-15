@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "tradewind_animal_feeders:oak_feeder",
+    "tradewind_animal_feeders:spruce_feeder",
+    "tradewind_animal_feeders:birch_feeder",
+    "tradewind_animal_feeders:jungle_feeder",
+    "tradewind_animal_feeders:acacia_feeder",
+    "tradewind_animal_feeders:dark_oak_feeder",
+    "tradewind_animal_feeders:mangrove_feeder",
+    "tradewind_animal_feeders:cherry_feeder",
+    "tradewind_animal_feeders:bamboo_feeder",
+    "tradewind_animal_feeders:crimson_feeder",
+    "tradewind_animal_feeders:warped_feeder"
+  ]
+}

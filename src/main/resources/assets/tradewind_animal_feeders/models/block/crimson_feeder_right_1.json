@@ -1,0 +1,7 @@
+{
+  "parent": "tradewind_animal_feeders:block/template_right_1",
+  "textures": {
+    "planks": "minecraft:block/crimson_planks",
+    "food": "minecraft:block/hay_block_side"
+  }
+}
