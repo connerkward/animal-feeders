@@ -1,34 +1,29 @@
-# CurseForge listing: Animal Feeders
+# CurseForge listing: Animal Feeder
 
-- Name: Animal Feeders; slug `animal-feeders`; category: Mobs
+- Name: Animal Feeder; slug `animal-feeder`; category: Mobs
 - Summary: Wooden feeder troughs for every wood. Fill one with feed and nearby animals walk over, eat and breed; babies grow up faster.
-- License: MIT; logo `publish/icon-400.png`
+- License: MIT; logo `publish/icon.png`
 - File: `animalfeeders-neoforge-1.21.1-1.0.0.jar`; game versions 1.21.1, NeoForge, Java 21; release type release
 - Relations: none
 
 ## Description
 
-**Animal Feeders** adds wooden feeder troughs for every vanilla wood type. Fill one with food and the animals around it walk over, eat, and breed. Babies can eat too and grow up sooner.
+Fill the trough, and the animals come to you.
 
-**Needs NeoForge 1.21.1 on both client and server.** No other dependencies.
+**Animal Feeder** adds wooden feeding troughs in every wood. Drop some food in and the animals nearby wander over, eat and breed, with no more chasing the herd around the pen with a handful of wheat. Babies eat too, and grow up faster.
 
-### Feeders
-- 11 feeders, one per wood: oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, bamboo, crimson and warped. Craft one from three planks over two sticks.
-- Place two side by side facing the same way and they join into one double trough with more room, like a chest. Break one half and the other turns single again, keeping its food.
-- Fences, walls and panes connect to a feeder, so it fits into a fenceline. Hoppers can fill it (configurable) and a comparator reads how full it is.
+<!-- gallery -->
 
-### Feeding and breeding
-- Adults of the same species that are ready to breed walk to the feeder, eat one item each, and breed the vanilla way. Babies eat one item and grow faster.
-- Tamed animals and bees are never fed.
-- Anything edible works as feed, plus the item tag `tradewind_animal_feeders:animal_feed` (seeds, crops, hay, flowers and more).
+## What it adds
+- **Every wood.** Eleven feeders, from oak to warped.
+- **Hands-free breeding.** Adults ready to breed come to eat and breed the normal way.
+- **Double troughs.** Place two side by side and they join into one long trough.
+- **Part of the fence.** A feeder is as tall as a fence, so animals cannot jump it, and fences, walls and panes join onto it. Build it right into your pen wall.
+- **Fits your farm.** Hoppers can fill it, and a comparator reads how full it is.
+- **Set each one up.** Choose which animals it feeds, how far it reaches, whether it breeds adults or raises babies, and a daily breeding limit.
 
-### Per-feeder settings
-Open the feeder and press Settings: switch it on or off, choose whether it breeds adults or feeds babies (and how fast they grow), set a custom reach from 1 to 32 blocks, pick which species it serves (including modded animals by id), set a breeding limit per day or in total, and rename it. Show Range outlines the reach for 10 seconds.
+## Getting started
+Craft one from three planks over two sticks, set it down in your pen and put food in it. Seeds, crops, hay and flowers all work. Pets and bees are never fed, and modded animals are welcome.
 
-### Config
-`config/tradewind_animal_feeders-common.toml`: feeding radius, check interval, animals per cycle, breeding on/off, hopper input and extraction, line of sight, particles and sounds.
-
-### Worlds from earlier builds
-Feeders from pre-release builds (id `animalfeederplus`) are converted automatically.
-
-Inspired by Animal Feeder+ by Apricats; no code or assets from it.
+## Requirements
+Minecraft 1.21.1 and NeoForge. Nothing else. Install on both the client and the server. Inspired by Animal Feeder+ by Apricats, and written from scratch.

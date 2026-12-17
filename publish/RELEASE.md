@@ -1,4 +1,4 @@
-# Manual release checklist: Animal Feeders 1.0.0 (NeoForge 1.21.1)
+# Manual release checklist: Animal Feeder 1.0.0 (NeoForge 1.21.1)
 
 Version comes from `gradle.properties` (`mod_version`). Build with JDK 21: `./gradlew build` -> `build/libs/animalfeeders-neoforge-1.21.1-1.0.0.jar` (contains LICENSE).
 

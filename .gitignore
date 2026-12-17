@@ -1,6 +1,4 @@
 build/
-run/
-runs/
 .gradle/
-libs/*.jar
-*.log
+run/
+.serve-url

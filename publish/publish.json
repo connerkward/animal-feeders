@@ -1,8 +1,9 @@
 {
   "mod_id": "tradewind_animal_feeders",
-  "display_name": "Animal Feeders",
-  "slug": "animal-feeders",
+  "display_name": "Animal Feeder",
+  "slug": "animal-feeder",
   "summary": "Wooden feeder troughs for every wood. Fill one with feed and nearby animals walk over, eat and breed; babies grow up faster.",
+  "tagline": "Fill the trough and the animals come to you",
   "license_id": "MIT",
   "version_from": "gradle.properties",
   "jar": "build/libs/animalfeeders-neoforge-1.21.1-{version}.jar",
@@ -24,9 +25,41 @@
     "modrinth": "publish/MODRINTH.md",
     "curseforge": "publish/CURSEFORGE.md",
     "changelog": "publish/CHANGELOG.md",
-    "icon": "publish/icon-512.png"
+    "icon": "publish/icon.png",
+    "banner": "publish/banner.png"
   },
-  "gallery": [],
+  "gallery": [
+    {
+      "file": "animal-feeders-01-pen-feeding.png",
+      "title": "A pen at feeding time",
+      "description": "Feeders in a pen, each filled for its own animals."
+    },
+    {
+      "file": "animal-feeders-02-fill-levels.png",
+      "title": "Fill levels",
+      "description": "You can read how full a feeder is at a glance."
+    },
+    {
+      "file": "animal-feeders-03-feeder-in-pen-wall.png",
+      "title": "Feeder in the fence",
+      "description": "A feeder set into the pen wall, reachable from both sides."
+    },
+    {
+      "file": "animal-feeders-04-animals-at-the-trough.png",
+      "title": "At the trough",
+      "description": "Cows, sheep and pigs lining up to eat."
+    },
+    {
+      "file": "animal-feeders-05-fence-line-pen.png",
+      "title": "Fence-line pen",
+      "description": "A feeder joins the fence like any other post."
+    },
+    {
+      "file": "animal-feeders-06-stone-wall-joins-feeder.png",
+      "title": "Stone wall joins",
+      "description": "Feeders connect to stone walls as well as fences."
+    }
+  ],
   "export": {
     "exclude": [
       "build/**",
@@ -35,5 +68,9 @@
       "tools/model-viewer/vanilla/**"
     ],
     "jar_exclude": []
+  },
+  "curseforge": {
+    "project_id": 1878918,
+    "url": "https://www.curseforge.com/minecraft/mc-mods/animal-feeders"
   }
 }
